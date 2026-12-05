@@ -50,10 +50,14 @@ This analysis provides a structured, data-driven assessment to help address thes
 
 ---
 
-##  Executive Dashboard
+### Dashboard Visualizations
 
-The executive dashboard consolidates the major performance indicators and business findings into a single reporting view.
+The executive dashboard includes four visual analyses:
 
+- Sales versus profit by product category.
+- Total profit comparison across the four geographic regions.
+- Profitability analysis by discount tier.
+- Profit contribution by customer segment.
 ![Superstore Executive Dashboard](Screenshots/executive-dashboard.png)
 
 ### Key Performance Indicators
